@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form onsubmit="check()" action="" id="hw">
+        <lable for="name">Name:</lable>
+        <input type="text" id="name">
+        <br>
+        <lable for="age">Age:</lable>
+        <input type="number" id="age" min="1" max="99">
+        <br>
+        <button type="submit">Sign up</button>
+        <button type="button"   onclick="Alert()">Click me</button>
+
+    
+
+    </form>
+    <script>
+        function check(){
+            let name=document.getElementById("name").value;
+            let age=document.getElementById("age").value;
+
+            console.log(name);
+            console.log(age);
+            event.preventDefault();
+        }
+
+        
+
+        function Alert(){
+            alert("Button was clicked!!!HAHAHAHA");
+        }
+    </script>
+
+    
+</body>
+</html>

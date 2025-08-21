@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Profile Card</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f4f4f4;
+    }
+
+    .card {
+      width: 250px;
+      padding: 15px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: 0.3s;
+      cursor: pointer;
+      position: relative;
+    }
+
+    /* Glow on hover */
+    .card:hover {
+      box-shadow: 0 0 12px rgba(0, 150, 255, 0.6);
+    }
+
+    /* Favourite state */
+    .favourite {
+      border: 2px solid gold;
+    }
+
+    .favourite::after {
+      content: "⭐";
+      position: absolute;
+      top: 8px;
+      right: 8px;
+    }
+
+    .input-group {
+      margin: 10px 0;
+      text-align: left;
+    }
+
+    .input-group input {
+      width: 100%;
+      padding: 6px;
+      border: 2px solid #ccc;
+      border-radius: 5px;
+      outline: none;
+    }
+
+    .hint {
+      font-size: 11px;
+      color: grey;
+      display: none;
+    }
+
+    .hint.active {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card" id="profileCard">
+    <h3>Profile</h3>
+
+    <div class="input-group">
+      <label>Name</label>
+      <input id="name" type="text" required placeholder="Enter name">
+      <small class="hint">Type your full name</small>
+    </div>
+
+    <div class="input-group">
+      <label>Email</label>
+      <input id="email" type="email" required placeholder="Enter email">
+      <small class="hint">Example: you@mail.com</small>
+    </div>
+
+    <div class="input-group">
+      <label>Age</label>
+      <input id="age" type="number" required placeholder="Enter age">
+      <small class="hint">Must be a number</small>
+    </div>
+
+    <button type="submit">Save</button>
+  </div>
+
+  <script>
+    var card = document.getElementById("profileCard");
+    var inputs = document.getElementsByTagName("input");
+
+    // Double click to toggle favourite
+    card.addEventListener("dblclick", function(){
+      this.classList.toggle("favourite");
+    });
+
+    // Loop through all inputs
+    for (var i = 0; i < inputs.length; i++) {
+      var input = inputs[i];
+      var hint = input.nextElementSibling;
+
+      // Show hint on focus
+      input.addEventListener("focus", function(){
+        this.nextElementSibling.classList.add("active");
+        this.style.border = "2px solid dodgerblue"; // highlight
+      });
+
+      // Hide hint on blur
+      input.addEventListener("blur", function(){
+        this.nextElementSibling.classList.remove("active");
+        this.style.border = "2px solid #ccc"; // reset
+      });
+    }
+  </script>
+
+</body>
+</html>

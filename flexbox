@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> My first page </title>
+    </head>
+    <style>
+
+        .card {
+        
+            background: aquamarine;
+            padding: 20px;
+            width: 200px;
+            height:300px;
+            flex-direction: column;
+            text-align: center;
+
+        }
+            
+
+        .row{
+            display:flex;
+            gap:20 px;  /* The space between each child */
+            justify-content: space-around; /* Controls left & right */
+           
+            flex-direction: row;
+            height: 70vh;
+            background-color: lightblue;
+            /* Flex-direct is a row by default*/
+        }
+    </style>
+    <body>
+       
+
+    <div class="row"> 
+         
+        <div class="card">
+            <h1>Elsa</h1>
+            <img src ="elsa-doll-frozen-cake.jpg" height="150" width="150">
+            <h3 text-align="center">$63</h3>
+            <button type="submit">buy now</button>
+        </div> 
+        <div class="card">
+            <h1>Anna</h1>
+            <img src="Ngm-i1MEHv-491902328-1.avif " height="150" width="150">
+            <h3 text-align="center">$83</h3>
+            <button type="submit">buy now</button>
+        </div>
+        <div class="card">
+            <h1>Olaf</h1>
+            <img src=" e60aa762ae8186d7be9bfc59b209059c45ef21d2.jpg" height="150" width="150">
+            <h3 text-align="center">$53</h3>
+            <button type="submit">buy now</button>
+
+        </div>
+       
+    </div>
+    </body>
+</html>
+    
+

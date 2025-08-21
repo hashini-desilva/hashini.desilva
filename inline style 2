@@ -1,0 +1,79 @@
+     
+     
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> My first page </title>
+    </head>
+    <!--Internal CSS-->
+    <style>
+        body{
+            background-color: #f0f0f0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        /* use hashtag to target id 
+            use dot to target class
+        */
+
+
+
+
+
+        /* 
+     short form:
+     1 Value
+     padding:10px;
+     Applies to all sides
+     2 values:
+     padding:10px 20px;
+     Top and bottom 10px,L & R 20px
+     3 values:
+     padding:10px 20px 30px
+     4 values
+     padding:10px 20px 30px 40px
+     top 10, R20, bottom 30,L 40 
+     */
+        #heading1{
+            color:pink;
+            text-align: center;
+            padding:50px;
+            border:2px dotted navy; /* dashed ,solid, dotted etc*/
+            border-radius: 20%; /* curving the margin */
+            margin:25% 0% 0% 70%; /* top,left,bottom,right */
+            width:200px;
+
+        }
+        .heading2{
+            color:red;
+            text-align: right;
+        }
+        p{
+            color:darkblue;
+            font-size: 16px;
+            
+
+
+        }
+        .paragraph{
+            color:yellow;
+            background-color:red;
+            text-align: center;
+
+        }
+
+        /*change paragraph colour to green*/
+
+    </style>
+
+    <body> 
+        <h1 id="heading1">Hello</h1>
+        <h1 class="heading2">World</h1>
+        <p>Hello world hello hello helo hello hello</p>
+        <p class="paragraph">Test 2</p>
+    <!-- Style this second paragraph
+     give it a class
+     make it yellow put it at the center
+     change the background color to red -->
+     
+
+     
